@@ -191,7 +191,8 @@ const guideSidebar: DefaultTheme.SidebarItem[] = requirePages([
         collapsed: false,
         items: [
           { text: 'Display issued card details', link: '/guide/issuing' },
-          { text: "Verify a customer's identity", link: '/guide/identity' }
+          { text: "Verify a customer's identity", link: '/guide/identity' },
+          { text: 'Generate API clients for MoonPay', link: '/guide/moonpay-api-clients' }
         ]
       }
     ]

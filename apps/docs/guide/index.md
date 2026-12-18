@@ -87,6 +87,7 @@ Background on how Vue Stripe and Stripe fit together, and why. Read these when y
 
 - [Display issued card details](/guide/issuing) to Stripe Issuing cardholders
 - [Verify a customer's identity](/guide/identity)
+- [Generate API clients for MoonPay](/guide/moonpay-api-clients) from its OpenAPI specification
 
 ## Live demos
 
